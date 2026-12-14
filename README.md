@@ -40,3 +40,20 @@ Siddharth Balasaheb Shinde
 
 Aspiring Cricket Data Analyst
 
+
+## Dashboard Screenshots
+
+### 1. Home Dashboard
+![Home](Home.png)
+
+### 2. IPL Match Overview & Winning Factors
+![Match Overview](IPL%20Match%20Overview%20%26%20Winning%20Factors.png)
+
+### 3. Match Strategy Analysis
+![Match Strategy](Match%20Strategy%20Analysis.png)
+
+### 4. Powerplay Performance Analysis
+![Powerplay Analysis](Powerplay%20Performance%20Analysis.png)
+
+### 5. Venue Performance Analysis
+![Venue Analysis](Venue%20Performance%20Analysis.png)
