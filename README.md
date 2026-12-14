@@ -35,6 +35,13 @@ This project analyses IPL match data to understand match strategies and identify
 ## Project Outcomes
 Explore historical IPL match patterns and use data visualisation to understand the factors associated with successful match strategies.
 
+
+## Dashboard Screenshots
+
+Add your actual uploaded screenshot filenames below:
+
+![IPL Match Strategy Dashboard](YOUR_SCREENSHOT_FILENAME.png)
+
 ## Author
 Siddharth Balasaheb Shinde
 
